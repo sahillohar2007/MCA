@@ -1,0 +1,20 @@
+//led binary counter
+
+#include <reg51.h>
+
+void delay(unsigned int time){
+	unsigned int i,j;
+	for(i;i<time;i++){
+		for(j;j<0xFF;j++);
+		}
+}
+
+void main(){
+	unsigned char count;
+	while(1){
+	for(count=0;count<255;count++){
+		P1=count;
+		delay(2000);
+		}
+	}
+}
