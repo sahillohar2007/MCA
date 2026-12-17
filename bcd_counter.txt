@@ -1,0 +1,23 @@
+//bcd counter
+
+#include <reg51.h>
+
+void delay(unsigned int time){
+	
+	unsigned int i,j;
+	for(i=0;i<time;i++)
+		{
+			for(j=0;j<0xFF;j++);
+		}
+}
+
+void main(){
+unsigned char count;
+
+while(1){
+	for(count=0;count<10;count++){
+		P1=count;
+		delay(2000);
+	}
+	}
+}
