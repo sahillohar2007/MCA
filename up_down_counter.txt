@@ -1,0 +1,33 @@
+#include <reg51.h>
+
+void delay(unsigned int time)
+{
+    unsigned int i, j;
+
+    for(i = 0; i < time; i++)
+    {
+        for(j = 0; j < 0xff; j++);
+    }
+}
+
+void main()
+{
+    unsigned int i;
+
+    while(1)
+    {
+        // Increasing
+        for(i = 0; i <= 0xff; i++)
+        {
+            P1 = i;
+            delay(100);
+        }
+
+        // Decreasing
+        for(i = 0xff; i > 0; i--)
+        {
+            P1 = i;
+            delay(100);
+        }
+    }
+}
